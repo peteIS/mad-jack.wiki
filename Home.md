@@ -1,4 +1,1 @@
-Welcome to the mad-jack RF wiki!
-
-Here you will find a step by step guide for configuring a radio frequency network monitoring system.
-Following the table of contents would direct you to the needed tools, software and procedures.
+This Wiki will cover the needed steps to understand and recreate the RF monitoring system created. It covers and portrays the needed components for successful implementation and use of the system.
